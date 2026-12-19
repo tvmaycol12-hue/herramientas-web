@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111214">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Blackjack AI">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/styles.css">
+<title>Blackjack AI</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">♠</span> Blackjack AI</div>
+  <div class="top-meta">
+    <span id="mode-badge" class="badge">—</span>
+    <span id="health" class="dot" title="Estado del motor"></span>
+  </div>
+</header>
+<div id="rules-line" class="rules-line">—</div>
+
+<main id="view" aria-live="polite"></main>
+
+<nav class="tabs" id="tabs">
+  <a href="#inicio" data-tab="inicio">Inicio</a>
+  <a href="#modalidad" data-tab="modalidad">Modalidad</a>
+  <a href="#mesa" data-tab="mesa">Mesa</a>
+  <a href="#analisis" data-tab="analisis">Análisis</a>
+  <a href="#conteo" data-tab="conteo">Conteo</a>
+  <a href="#decision" data-tab="decision">Decisión</a>
+  <a href="#simulaciones" data-tab="simulaciones">Simulación</a>
+  <a href="#agente" data-tab="agente">Agente</a>
+  <a href="#oportunidades" data-tab="oportunidades">Oportunidad</a>
+  <a href="#historial" data-tab="historial">Historial</a>
+  <a href="#informes" data-tab="informes">Informes</a>
+</nav>
+<div id="tooltip" class="tooltip" role="tooltip"></div>
+<div id="toast" class="toast"></div>
+<script src="/static/charts.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

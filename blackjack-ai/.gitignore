@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+datasets/*.sqlite3
+datasets/*.sqlite3-*
+reports/*.pdf
+reports/*.csv
+reports/*.json
+!reports/ejemplo_*

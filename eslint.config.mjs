@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Subproyecto Python + PWA independiente (no forma parte del sitio Next.js):
+    "blackjack-ai/**",
   ]),
 ]);
 
